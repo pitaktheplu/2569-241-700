@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChatGPT Plus Checkout</title>
+</head>
+<body>
+  <main>
+    <h1>Start your free Plus trial </h1>
+    <form autocomplete="off">
+      <section>
+        <h2>Pay with</h2>
+        <button type="button" >Apple Pay</button>
+        <button type="button" >Link</button>
+        <button type="button" >Google Pay</button>
+        <p>Or</p>
+        <fieldset>
+          <legend>Card details</legend>
+          <p>
+            <label for="card">Card number *</label><br>
+            <input id="card" type="text" inputmode="numeric"
+                   placeholder="0000000000000000" required
+                   pattern="[0-9]{13,19}" maxlength="19">
+          </p>
+          <p>
+            <label for="expiry">Expiration date (MM/YY) *</label><br>
+            <input id="expiry" type="text" placeholder="MM/YY"
+                   pattern="(0[1-9]|1[0-2])/[0-9]{2}"
+                   maxlength="5" required>
+          </p>
+          <p>
+            <label for="cvv">Security code (CVV) *</label><br>
+            <input id="cvv" type="password" inputmode="numeric"
+                   pattern="[0-9]{3,4}" maxlength="4" required>
+          </p>
+          <p>
+            <input id="save-card" type="checkbox">
+            <label for="save-card">Save payment details to OpenAI OpCo, LLC for future purchases</label>
+          </p>
+        </fieldset>
+      </section>
+
+      <fieldset>
+        <section>
+            <h2>ChatGPT Plus</h2>
+            <p>Top features</p>
+            <ul>
+                <li>Cancel anytime</li>
+                <li>We'll remind you before your trial ends</li>
+                <li>Expanded messaging and uploads</li>
+                <li>More image creation, faster loading</li>
+                <li>Expanded deep research and agent mode</li>
+            </ul>
+            <hr>
+            <table>
+                <tbody>
+                    <tr>
+                        <td>Monthly subscription</td>
+                        <td>THB 653.27</td>
+                    </tr>
+                    <tr>
+                        <td>Promo code</td>
+                        <td>-THB 653.27</td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                        <small>plus-1-month-free</small>
+                        <button type="button" aria-label="Remove promo code">×</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>VAT (0%)</td>
+                        <td>THB 0.00</td>
+                    </tr>
+                    </tbody>
+                    <tfoot>
+                    <tr>
+                        <td><strong>Due today</strong></td>
+                        <td><strong>THB 0.00</strong></td>
+                    </tr>
+                    </tfoot>
+                </table>
+
+                <p><button type="submit">Subscribe</button></p>
+            </section>
+      </fieldset>
+    </form>
+  </main>
+</body>
+</html>
